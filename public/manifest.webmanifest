@@ -1,0 +1,10 @@
+{
+  "name": "Barkat Connect",
+  "short_name": "Barkat",
+  "description": "Rice sourcing, orders and live truck tracking",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f3ea",
+  "theme_color": "#1f4d3a",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

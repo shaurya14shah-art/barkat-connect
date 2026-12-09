@@ -1,0 +1,17 @@
+{
+  "name": "barkat-connect",
+  "version": "1.0.0",
+  "description": "Mill sourcing, orders and live truck tracking for Barkat rice",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "demo": "node server/seed.js",
+    "reset": "node server/seed.js --empty"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
